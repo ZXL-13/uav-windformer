@@ -1,0 +1,14 @@
+# Python / 工具缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.idea/
+
+# 本地启动脚本与日志
+start-demo.bat
+*.log
+
+# 实验过程目录（只保留 outputs/ 下的最终结果）
+outputs/_*/
+.DS_Store
