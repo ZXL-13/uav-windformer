@@ -1,0 +1,167 @@
+{
+  "data": {
+    "file": "data/wind_sample.csv",
+    "rows": 481,
+    "sessions": 2,
+    "windows": 447,
+    "input_steps": 12,
+    "future_steps": 6,
+    "history_seconds": 24,
+    "horizon_seconds": 12
+  },
+  "split": {
+    "mode": "session",
+    "train": 312,
+    "val": 66,
+    "test": 69,
+    "test_session": [
+      1,
+      2
+    ],
+    "test_time_range": [
+      "12:29:27",
+      "12:41:04"
+    ]
+  },
+  "model": {
+    "config": {
+      "input_dim": 6,
+      "input_time_steps": 12,
+      "input_spatial_points": 1,
+      "future_steps": 6,
+      "output_spatial_points": 1,
+      "d_model": 64,
+      "nhead": 4,
+      "num_encoder_layers": 2,
+      "dim_feedforward": 128,
+      "dropout": 0.15,
+      "max_time_steps": 64,
+      "max_spatial_points": 8,
+      "residual": true
+    },
+    "params": 112978,
+    "best_epoch": 1,
+    "epochs_run": 26,
+    "selection_metric": "val_rmse",
+    "best_val_loss": 0.5053582101157217,
+    "best_val_rmse": 1.405632514485386,
+    "train_seconds": 6.27,
+    "seed": 42
+  },
+  "model_test": {
+    "n": 414,
+    "n_dir": 414,
+    "speed_rmse": 1.1997833831986437,
+    "speed_mae": 0.8765661695268749,
+    "speed_bias": 0.04968427270123803,
+    "speed_r2": -0.8763586630330096,
+    "dir_mae": 27.48457802166749,
+    "dir_median": 5.626943426554149,
+    "pred_speed_mean": 2.7523412867904016,
+    "true_speed_mean": 2.7026570140891635,
+    "loss": 0.6040994533594104
+  },
+  "persistence_test": {
+    "n": 414,
+    "n_dir": 414,
+    "speed_rmse": 1.201378028638815,
+    "speed_mae": 0.8775362323771841,
+    "speed_bias": 0.046618360424966226,
+    "speed_r2": -0.8813497560295571,
+    "dir_mae": 27.48743962879246,
+    "dir_median": 5.650000120838243,
+    "pred_speed_mean": 2.7492753745141294,
+    "true_speed_mean": 2.7026570140891635
+  },
+  "per_horizon": {
+    "model": [
+      {
+        "step": 1,
+        "speed_rmse": 1.1261643946708786,
+        "speed_mae": 0.7728926546640716,
+        "dir_mae": 12.094767828533412,
+        "n": 69
+      },
+      {
+        "step": 2,
+        "speed_rmse": 1.1970117541184713,
+        "speed_mae": 0.8708224647162348,
+        "dir_mae": 20.590564801338875,
+        "n": 69
+      },
+      {
+        "step": 3,
+        "speed_rmse": 1.18248226021422,
+        "speed_mae": 0.856170746163321,
+        "dir_mae": 26.36534221843293,
+        "n": 69
+      },
+      {
+        "step": 4,
+        "speed_rmse": 1.184482587497291,
+        "speed_mae": 0.8746403308742409,
+        "dir_mae": 30.919319146434184,
+        "n": 69
+      },
+      {
+        "step": 5,
+        "speed_rmse": 1.188908859299838,
+        "speed_mae": 0.8721211446231821,
+        "dir_mae": 35.66912084652714,
+        "n": 69
+      },
+      {
+        "step": 6,
+        "speed_rmse": 1.3118803469631075,
+        "speed_mae": 1.0127496761201995,
+        "dir_mae": 39.26835328873839,
+        "n": 69
+      }
+    ],
+    "persistence": [
+      {
+        "step": 1,
+        "speed_rmse": 1.1245611045268247,
+        "speed_mae": 0.7710144911343635,
+        "dir_mae": 12.094202746476462,
+        "n": 69
+      },
+      {
+        "step": 2,
+        "speed_rmse": 1.1952805658076513,
+        "speed_mae": 0.8666666702123812,
+        "dir_mae": 20.56666658443188,
+        "n": 69
+      },
+      {
+        "step": 3,
+        "speed_rmse": 1.1864573931334075,
+        "speed_mae": 0.8594202913232373,
+        "dir_mae": 26.359420122083886,
+        "n": 69
+      },
+      {
+        "step": 4,
+        "speed_rmse": 1.1823582386094906,
+        "speed_mae": 0.8724637664812243,
+        "dir_mae": 30.905797268797446,
+        "n": 69
+      },
+      {
+        "step": 5,
+        "speed_rmse": 1.1943101778776453,
+        "speed_mae": 0.8782608711131076,
+        "dir_mae": 35.68840590275243,
+        "n": 69
+      },
+      {
+        "step": 6,
+        "speed_rmse": 1.3170014222671402,
+        "speed_mae": 1.0173913039987899,
+        "dir_mae": 39.31014514821266,
+        "n": 69
+      }
+    ]
+  },
+  "generated_at": "2026-12-22T23:04:28"
+}
