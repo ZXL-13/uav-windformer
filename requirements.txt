@@ -1,4 +1,4 @@
-# Python 3.10+；CPU 环境即可运行（约 10 秒训练完）
+# Python 3.10+；CPU 环境即可运行
 # 如安装 torch 较慢，可先用 CPU wheel 源：
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
 torch>=2.4
