@@ -179,11 +179,10 @@ uav-windformer/
 
 地面站AI智能数据处理平台总体架构图
 
-<img width="538" height="303" alt="image" src="https://github.com/user-attachments/assets/c9ab97a4-21fa-473d-b6d7-2bdec5abcce3" />
+<img width="1260" height="709" alt="1" src="https://github.com/user-attachments/assets/cac48780-2844-4624-b43d-cc2770e52a2c" />
 
 项目技术路线图
-
-<img width="335" height="353" alt="image" src="https://github.com/user-attachments/assets/8826fcb9-e1ef-4276-9059-f8e957408477" />
+<img width="899" height="953" alt="2" src="https://github.com/user-attachments/assets/7685e7de-e3c4-45f7-a3cf-5830dff323c0" />
 
 基于Transformer的风场信号优化效果对比图
 
