@@ -179,7 +179,7 @@ uav-windformer/
 
 地面站AI智能数据处理平台总体架构图
 
-<img width="538" height="303" alt="image" src="https://github.com/user-attachments/assets/5ce3df90-5821-4799-ad09-6f0a2b60995b" />
+<img width="538" height="303" alt="image" src="https://github.com/user-attachments/assets/c9ab97a4-21fa-473d-b6d7-2bdec5abcce3" />
 
 项目技术路线图
 
