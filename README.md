@@ -9,7 +9,7 @@
 
 ---
 
-## 结果先说清楚
+## 结果
 
 测试集：69 个窗口 / 414 个未来时刻（会话 1、2 各自按时间留出的后 15%）。
 
@@ -19,9 +19,9 @@
 | 持续性基线（未来 = 历史最后一步） | 1.201 | 0.878 | 27.5° | 5.7° |
 | Gitee 原型自带 `predictions.csv`（71 窗口，原切分，仅作量级参考） | 1.48 | 1.17 | 52.4° | 48.0° |
 
-**直说结论：**
+**结论：**
 
-- 12 秒预测里，持续性基线非常强；整理后的 WindFormer 与它基本持平（分步 RMSE 差都 < 0.01 m/s）。这不是一个“模型显著领先”的结果。
+- 12 秒预测里，持续性基线非常强；整理后的 WindFormer 与它基本持平（分步 RMSE 差都 < 0.01 m/s）。
 - Gitee 原型原脚本的测试 RMSE 1.48、预测平均风速 1.79 m/s（真实 2.88），存在系统性偏低、预测方差坍缩的问题。
 - 本仓库的重点是把原型**整理成可复现的工程**：修复滑窗跨断档、切分/归一化、验证集选模指标等问题，补上持续性基线与分步误差，并如实报告。  
   要显著超过持续性基线，需要更长、多工况、多节点的数据；481 条 / 16 分钟不够。
@@ -169,13 +169,22 @@ uav-windformer/
 └── README.md
 ```
 
+项目研究内容框架图
+<img width="493" height="232" alt="image" src="https://github.com/user-attachments/assets/21ae3f7b-3999-4740-a851-c7a399cf7616" />
+无人机超声波测风装置结构与实物图
+<img width="1328" height="740" alt="image" src="https://github.com/user-attachments/assets/6e776e36-d543-4ee1-988e-9ace43bee902" />
+地面站AI智能数据处理平台总体架构图
+<img width="538" height="303" alt="image" src="https://github.com/user-attachments/assets/5ce3df90-5821-4799-ad09-6f0a2b60995b" />
+项目技术路线图
+<img width="335" height="353" alt="image" src="https://github.com/user-attachments/assets/8826fcb9-e1ef-4276-9059-f8e957408477" />
+基于Transformer的风场信号优化效果对比图
+<img width="511" height="244" alt="image" src="https://github.com/user-attachments/assets/c63b51aa-4e2c-4431-89df-62023a030b39" />
 ---
 
 ## 来源与说明
 
-- 原始代码与数据来自团队比赛期间的 Gitee 临时仓库 `Nifeng-CN/uav-transformer`（WindFormer 原型）；本仓库在其基础上重组目录、合并模型定义、重写数据管线与评测、补充演示界面与文档。
+- 原始代码与数据来自团队比赛期间的 Gitee 临时仓库 `Nifeng-CN/uav-transformer`；本仓库在其基础上重组目录、合并模型定义、重写数据管线与评测、补充演示界面与文档。
 - 本仓库在 AI 编码工具辅助下整理重构；数据口径、切分方式、评测指标与结论如文中所述，所有结果均可用仓库内脚本复现。
-- **不宣称复现或达到项目研究报告中的 4D 整机效果**；这里只做单点短时预测部分，且如实报告了“未显著超过持续性基线”的结果。
 - 原始数据中的绝对经纬度已转为相对位移，不对公众暴露具体采集位置。
 
-MIT License.
+
