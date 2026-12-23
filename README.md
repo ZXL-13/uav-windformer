@@ -170,15 +170,25 @@ uav-windformer/
 ```
 
 项目研究内容框架图
+
 <img width="493" height="232" alt="image" src="https://github.com/user-attachments/assets/21ae3f7b-3999-4740-a851-c7a399cf7616" />
+
 无人机超声波测风装置结构与实物图
+
 <img width="1328" height="740" alt="image" src="https://github.com/user-attachments/assets/6e776e36-d543-4ee1-988e-9ace43bee902" />
+
 地面站AI智能数据处理平台总体架构图
+
 <img width="538" height="303" alt="image" src="https://github.com/user-attachments/assets/5ce3df90-5821-4799-ad09-6f0a2b60995b" />
+
 项目技术路线图
+
 <img width="335" height="353" alt="image" src="https://github.com/user-attachments/assets/8826fcb9-e1ef-4276-9059-f8e957408477" />
+
 基于Transformer的风场信号优化效果对比图
+
 <img width="511" height="244" alt="image" src="https://github.com/user-attachments/assets/c63b51aa-4e2c-4431-89df-62023a030b39" />
+
 ---
 
 ## 来源与说明
